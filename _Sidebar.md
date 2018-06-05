@@ -1,3 +1,0 @@
-testing
-lala
-bela bela
